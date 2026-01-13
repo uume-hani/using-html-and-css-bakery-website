@@ -1,0 +1,40 @@
+body{
+    background-color:lightgray;
+}
+.container{
+display: flex;
+gap: 19px;
+flex-wrap: wrap;
+}
+.card{
+background-color: pink;
+padding: 15px;
+border: 5px saddlebrown solid ;
+border-radius: 10px;
+text-align: center;
+height: 400px;
+
+}
+button{
+background-color: rgb(151, 4, 4);
+color: bisque;
+font-weight: bold;
+width: 80px;
+height: 30px;
+font-size: 15px;
+border: none;
+border-radius: 10px;
+
+
+}
+.head{
+text-align: center;
+color: brown;
+background-color:bisque;
+font-weight: bold;
+font-size: 30px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+border: 5px solid pink;
+border-radius: 19px;
+width: 1550px;
+}
